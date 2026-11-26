@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090B14">
+  <title>ORBIT — твоя вселенная общения</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    :root{--bg:#090B14;--panel:#11182B;--purple:#7657FF;--cyan:#35C8FF;--white:#fff;--muted:#aab2ca}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#35236f 0%,transparent 48%),var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+    .wrap{max-width:560px;margin:auto;padding:22px 18px 40px}
+    .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+    .brand{font-weight:900;letter-spacing:4px;font-size:20px}.badge{font-size:11px;color:#d9d2ff;background:#7657ff30;border:1px solid #7657ff70;border-radius:99px;padding:7px 10px}
+    .hero{border:1px solid #ffffff18;background:linear-gradient(145deg,#171b36dd,#101526ee);border-radius:26px;padding:18px;box-shadow:0 18px 55px #0008;overflow:hidden}
+    .cover{width:100%;height:190px;object-fit:cover;border-radius:17px;background:#171b36}
+    h1{font-size:25px;line-height:1.15;margin:20px 0 10px} .lead{color:var(--muted);line-height:1.55;font-size:14px}
+    .version{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0}.chip{background:#ffffff0d;border:1px solid #ffffff16;padding:8px 11px;border-radius:12px;font-size:12px;color:#e6e9ff}
+    button,.btn{width:100%;border:0;border-radius:15px;padding:15px 16px;font-weight:800;font-size:15px;text-align:center;text-decoration:none;display:block;cursor:pointer}
+    .primary{background:linear-gradient(100deg,var(--purple),#5940d9);color:white;box-shadow:0 9px 24px #7657ff45}
+    .secondary{background:#ffffff0b;border:1px solid #ffffff20;color:white;margin-top:10px}
+    .section{display:none;margin-top:16px;background:var(--panel);border:1px solid #ffffff15;border-radius:22px;padding:19px}
+    .section.show{display:block}.section h2{margin:0 0 14px;font-size:19px}.section h3{color:#c8bdff;font-size:13px;letter-spacing:.5px;margin:20px 0 8px}
+    .section p,.section li{font-size:13px;line-height:1.65;color:#d4d9eb}.section ul{padding-left:19px;margin:7px 0}
+    .back{margin-top:14px;background:#ffffff0c;color:#fff;border:1px solid #ffffff1b}
+    .foot{text-align:center;color:#78819d;font-size:11px;margin-top:24px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><div class="brand">🌌 ORBIT</div><div class="badge">MESSENGER · 3.0.9</div></header>
+  <main>
+    <section class="hero" id="home">
+      <img class="cover" src="orbit-cover.png" alt="ORBIT">
+      <h1>Твоя вселенная общения</h1>
+      <div class="lead">Доброго времени суток! Вы попали на страницу нового мессенджера ORBIT 📣</div>
+      <div class="version"><span class="chip">Версия: 3.0.9</span><span class="chip">Обновление: 3 дня назад</span></div>
+      <a class="btn primary" href="ORBIT_3.apk" download>📥 Скачать ORBIT (APK)</a>
+      <button class="secondary" onclick="showInfo()">ℹ️ Информация</button>
+    </section>
+    <section class="section" id="info">
+      <h2>🌌 ORBIT — МЕССЕНДЖЕР НОВОГО ПОКОЛЕНИЯ</h2>
+      <p>ORBIT — современный мессенджер, созданный для быстрого, удобного и безопасного общения. Это единая цифровая платформа, объединяющая личные переписки, групповые чаты, звонки, сообщества и дополнительные возможности.</p>
+      <h3>🚀 ОСНОВНАЯ ИНФОРМАЦИЯ</h3>
+      <ul><li>Название: ORBIT</li><li>Категория: Мессенджер</li><li>Тип: Социальная коммуникационная платформа</li><li>Платформы: Android, iOS, Windows, macOS, Web</li><li>Целевая аудитория: Пользователи по всему миру</li><li>Основная концепция: Скорость, удобство, безопасность и свобода общения.</li><li>Слоган: «ORBIT — твоя вселенная общения».</li></ul>
+      <h3>💬 ОСНОВНЫЕ ВОЗМОЖНОСТИ</h3>
+      <ul><li>Личные переписки и групповые чаты.</li><li>Голосовые и видеозвонки.</li><li>Отправка фотографий, видео, документов и файлов.</li><li>Голосовые сообщения.</li><li>Редактирование, удаление, реакции и ответы на сообщения.</li><li>Пересылка сообщений.</li><li>Создание каналов и сообществ.</li><li>Публикация историй и настройка уведомлений.</li></ul>
+      <h3>🔐 БЕЗОПАСНОСТЬ</h3>
+      <ul><li>Двухфакторная аутентификация.</li><li>Защита аккаунтов и управление активными устройствами.</li><li>Настройки конфиденциальности и блокировка пользователей.</li><li>Контроль видимости профиля.</li><li>Сквозное шифрование личных переписок.</li></ul>
+      <h3>🎨 ДИЗАЙН И ИНТЕРФЕЙС</h3>
+      <p>Космическая минималистичная тема: чёрный #090B14, тёмно-синий #11182B, фиолетовый #7657FF, голубой #35C8FF и белый #FFFFFF. Плавные анимации, удобная навигация, светлая и тёмная темы, современные иконки и персонализация оформления.</p>
+      <h3>⭐ УНИКАЛЬНЫЕ ФУНКЦИИ</h3>
+      <ul><li>ORBIT ID — уникальный идентификатор пользователя.</li><li>ORBIT CLOUD — облачное хранилище файлов.</li><li>ORBIT AI — встроенный интеллектуальный помощник.</li><li>ORBIT SPACE — пространство для сообществ и групп.</li><li>ORBIT STORIES — публикация историй и фотографий.</li><li>ORBIT THEMES — создание пользовательских тем.</li><li>ORBIT TRANSLATE — автоматический перевод сообщений.</li><li>ORBIT CONNECT — синхронизация аккаунта между устройствами.</li></ul>
+      <h3>🌍 МИССИЯ ПРОЕКТА</h3>
+      <p>Главная миссия ORBIT — объединить людей в едином цифровом пространстве, предоставив им удобные инструменты для общения, обмена информацией и создания сообществ.</p>
+      <h3>📢 ДОБРО ПОЖАЛОВАТЬ В ORBIT!</h3>
+      <p>Твой мир общения начинается здесь. Общайся с друзьями, создавай сообщества, делись фотографиями, совершай звонки и открывай новые возможности.</p>
+      <p><b>🌌 ORBIT — ТВОЯ ВСЕЛЕННАЯ. ТВОИ ПРАВИЛА. ТВОЁ ОБЩЕНИЕ.</b><br><small>Статус: Концепция мессенджера.</small></p>
+      <button class="back" onclick="showHome()">← Назад</button>
+    </section>
+  </main>
+  <div class="foot">ORBIT · ТВОЯ ВСЕЛЕННАЯ ОБЩЕНИЯ</div>
+</div>
+<script>
+  const tg = window.Telegram?.WebApp;
+  if (tg) { tg.ready(); tg.expand(); try { tg.setHeaderColor('#090B14'); tg.setBackgroundColor('#090B14'); } catch(e) {} }
+  function showInfo(){document.getElementById('home').style.display='none';document.getElementById('info').classList.add('show');window.scrollTo(0,0)}
+  function showHome(){document.getElementById('info').classList.remove('show');document.getElementById('home').style.display='block';window.scrollTo(0,0)}
+</script>
+</body>
+</html>
